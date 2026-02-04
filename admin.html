@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🔐 Admin Panel</h1>
+</header>
+
+<section class="card">
+  <h3>Sayt matnlari</h3>
+  <input id="titleInput" placeholder="Sayt nomi">
+  <input id="descInput" placeholder="Tavsif">
+  <textarea id="portfolioInput" placeholder="Portfolio matni"></textarea>
+  <button onclick="saveText()">Saqlash</button>
+</section>
+
+<section class="card">
+  <h3>Yangilik qo‘shish</h3>
+  <input id="newsInput" placeholder="Yangilik matni">
+  <button onclick="addNews()">Qo‘shish</button>
+</section>
+
+<section class="card">
+  <h3>Rasm URL</h3>
+  <input id="imgInput" placeholder="Rasm linki">
+  <button onclick="saveImage()">Saqlash</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

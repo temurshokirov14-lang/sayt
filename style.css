@@ -1,0 +1,47 @@
+* { box-sizing: border-box; font-family: Arial; }
+
+body {
+  background: #f2f2f2;
+  margin: 0;
+  padding: 15px;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+header {
+  background: #2196f3;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+.dark .card { background: #1e1e1e; }
+
+img { width: 100%; border-radius: 10px; }
+
+button, input, textarea {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+}
+
+.whatsapp {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background: #25D366;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+}

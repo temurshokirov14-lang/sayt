@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biznes & Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <h1 id="siteTitle">Mening Biznesim</h1>
+  <p id="siteDesc">Web Developer & Designer</p>
+  <button onclick="toggleDark()">🌙 Dark mode</button>
+  <button onclick="changeColor()">🎨 Rang</button>
+</header>
+
+<section class="card">
+  <h2>🧑‍💼 Portfolio</h2>
+  <img id="profileImg" src="https://via.placeholder.com/400">
+  <p id="portfolioText">Zamonaviy saytlar yarataman.</p>
+</section>
+
+<section class="card">
+  <h2>📄 Yangiliklar</h2>
+  <div id="newsList"></div>
+</section>
+
+<section class="card">
+  <h2>📲 Aloqa</h2>
+  <a class="whatsapp" href="https://wa.me/998901234567" target="_blank">
+    WhatsApp yozish
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Biznes Sayt</p>
+  <a href="admin.html">🔐 Admin Panel</a>
+</footer>
+
+<video id="video" autoplay></video>
+<button onclick="takePhoto()">📸 Rasmga olish</button>
+<canvas id="canvas"></canvas>
+
+
+<script src="script.js"></script>
+</body>
+</html>
